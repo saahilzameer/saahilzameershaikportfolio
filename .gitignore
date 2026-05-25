@@ -1,6 +1,10 @@
 # dependencies
 node_modules
 
+# Large root-level media files (video lives in public/ for Next.js)
+/intro.mp4
+/harsh.png
+
 # Next.js build output
 .next
 out
